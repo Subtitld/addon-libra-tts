@@ -1,0 +1,58 @@
+{
+ "model": {
+  "repo": "Ekam/Libra-TTS",
+  "revision": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+  "files": [
+   {
+    "path": "config.json",
+    "size": 5117,
+    "sha256": "d303cca62a64645eab90a33701efeb4a8651bcc1f0cb8a9f1938a8d072a27bab"
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 11424108,
+    "sha256": "21cbba93fc2b3723c68db44ba5a8ff1a22a3f7bed34a5adbd5a165e17fff551c"
+   },
+   {
+    "path": "frontend/en_acronyms.txt",
+    "size": 10494,
+    "sha256": "7c2c2340b237d12e6afe6dafbb389936900879468817cc155ff01b35ece6b78a"
+   },
+   {
+    "path": "frontend/en_lexicon.tsv",
+    "size": 10847,
+    "sha256": "38bef48d028c75d0a2ac140d5411d90ce4efc58ac9f79a9ccb0506e060f749f3"
+   },
+   {
+    "path": "frontend/zh_rare_tokens.json",
+    "size": 118848,
+    "sha256": "87edf2f08cdb9db1b3632b5004fcb7dd449d364b7c9766967f790985a9cf2cd3"
+   },
+   {
+    "path": "onnx/talker.onnx",
+    "size": 1110407765,
+    "sha256": "5cf29ea9c9ba21937e01f56be683bb6f6cc0e91cb309dd77b44f3925b9ab5eba"
+   },
+   {
+    "path": "onnx/predictor.onnx",
+    "size": 175268473,
+    "sha256": "a4eecb0ec7842075f8d91e2ae32e62b399f220c334a8e3c63491e2d1a3792fc2"
+   },
+   {
+    "path": "onnx/decoder.onnx",
+    "size": 456334536,
+    "sha256": "84dc39a3a7366002b721cc635d0f266dfde9846196f8f95796827b3ca604903e"
+   }
+  ]
+ },
+ "jtalk": {
+  "files": [
+   {
+    "path": "open_jtalk_dic_utf_8-1.11.tar.gz",
+    "url": "https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz",
+    "size": 23646843,
+    "sha256": "fe6ba0e43542cef98339abdffd903e062008ea170b04e7e2a35da805902f382a"
+   }
+  ]
+ }
+}

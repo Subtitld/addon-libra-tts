@@ -1,0 +1,201 @@
+{
+  "manifest_version": 1,
+  "id": "libra-tts",
+  "version": "26.11.1",
+  "display_name": "Libra TTS (offline, 16 languages)",
+  "summary": "Libra TTS: 8 voices that each speak 16 languages at 24 kHz, in an optional style (whispering, cheerful, documentary...), and inline sounds like <laugh> or <sigh> in the line. The model (1,754 MB) downloads on the first line; Japanese also fetches a 24 MB dictionary. Runs on the CPU at about half real time.",
+  "author": "Subtitld",
+  "homepage": "https://github.com/Subtitld/addon-libra-tts",
+  "license": "Apache-2.0 (add-on, Libra TTS code and weights); OpenJTalk dictionary BSD-3-Clause",
+  "executable": "bin/libra-tts-addon",
+  "protocol": 1,
+  "startup_timeout_sec": 30,
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "tasks": [
+    "tts.synthesize"
+  ],
+  "compute": "cpu",
+  "voice_clone": false,
+  "languages": [
+    "ar",
+    "bn",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pa",
+    "pt",
+    "ru",
+    "ur",
+    "zh"
+  ],
+  "voices": [
+    {
+      "id": "libra-nina",
+      "language": "*",
+      "display_name": "Nina (female, warm)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "libra-sofia",
+      "language": "*",
+      "display_name": "Sofia (female, gentle)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "libra-aliya",
+      "language": "*",
+      "display_name": "Aliya (female, rich)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "libra-maya",
+      "language": "*",
+      "display_name": "Maya (female, cozy)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "libra-omar",
+      "language": "*",
+      "display_name": "Omar (male, deep)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "libra-jon",
+      "language": "*",
+      "display_name": "Jon (male, clear)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "libra-bob",
+      "language": "*",
+      "display_name": "Bob (male, storyteller)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "libra-sam",
+      "language": "*",
+      "display_name": "Sam (male)",
+      "sample_rate": 24000
+    }
+  ],
+  "models": [
+    {
+      "id": "libra-tts",
+      "display_name": "Libra TTS (0.3B + codec, fp32 ONNX)",
+      "repo": "Ekam/Libra-TTS",
+      "revision": "4a7835ada3d7e2fb59f5e03f20b9d5b8fe60272c",
+      "size_mb": 1754,
+      "license": "Apache-2.0",
+      "bundled": false,
+      "default": true
+    }
+  ],
+  "disk_required_mb": 2000,
+  "ram_required_mb": 3072,
+  "config_schema": {
+    "fields": [
+      {
+        "key": "style",
+        "type": "select",
+        "label": "Style",
+        "default": "none",
+        "options": [
+          {
+            "value": "none",
+            "label": "None: the voice as it is"
+          },
+          {
+            "value": "warm",
+            "label": "Warm and gentle"
+          },
+          {
+            "value": "cheerful",
+            "label": "Cheerful"
+          },
+          {
+            "value": "excited",
+            "label": "Excited"
+          },
+          {
+            "value": "sad",
+            "label": "Sad"
+          },
+          {
+            "value": "frightened",
+            "label": "Frightened"
+          },
+          {
+            "value": "calm",
+            "label": "Calm"
+          },
+          {
+            "value": "serious",
+            "label": "Serious"
+          },
+          {
+            "value": "wry",
+            "label": "Wry, dry humour"
+          },
+          {
+            "value": "tender",
+            "label": "Tender"
+          },
+          {
+            "value": "whispering",
+            "label": "Whispering"
+          },
+          {
+            "value": "dramatic",
+            "label": "Dramatic storytelling"
+          },
+          {
+            "value": "documentary",
+            "label": "Documentary narration"
+          }
+        ],
+        "help": "How every line is read. Lines can also hold the model's own sounds where they should happen: <laugh>, <sigh>, <gasp>, <short pause>..."
+      },
+      {
+        "key": "pace",
+        "type": "select",
+        "label": "Pace",
+        "default": "normal",
+        "options": [
+          {
+            "value": "normal",
+            "label": "Normal"
+          },
+          {
+            "value": "slow",
+            "label": "Slow"
+          },
+          {
+            "value": "fast",
+            "label": "Fast"
+          }
+        ],
+        "help": "Only with a style: without one, lines are read at the normal pace."
+      },
+      {
+        "key": "threads",
+        "type": "int",
+        "label": "CPU threads",
+        "default": 0,
+        "min": 0,
+        "max": 64,
+        "step": 1,
+        "help": "0 picks half the logical processors, at most 4: more was not faster."
+      }
+    ]
+  }
+}

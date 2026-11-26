@@ -1,0 +1,11 @@
+Libra TTS (https://github.com/ekambrar100/Libra-TTS, Apache-2.0)
+
+libra_addon/upstream/ is upstream's libra_tts package at commit
+1d390a8e0412b4879010c9432121821107363f60: config.py, frontend.py, prompt.py,
+sampling.py and onnx_backend.py, each with a header saying what changed (the
+tokenizer is the add-on's own, libra_addon/bpe.py; generate() takes a
+per-frame callback; no Hugging Face Hub client).
+
+The model is not in this archive; it downloads on the first line from
+Ekam/Libra-TTS on Hugging Face (Apache-2.0), at a pinned revision. LICENSE
+here is upstream's.

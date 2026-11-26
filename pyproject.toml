@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitld-addon-libra-tts"
+version = "26.11.1"
+description = "Subtitld add-on: offline text-to-speech with Libra TTS, 16 languages and 8 voices"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Subtitld", email = "jbopen@gmail.com" }]
+requires-python = ">=3.10"
+
+# ONNX Runtime runs the official ONNX release; the tokenizer is the add-on's
+# own, the generation loop is upstream's (numpy), pyopenjtalk reads Japanese
+# kanji, and the downloads use the standard library. Pinned: the graphs and
+# tests/data/upstream_codes.json were checked with it.
+dependencies = [
+    "onnxruntime==1.31.0",
+    "numpy>=1.26,<3",  # constraints.txt pins the release build
+    "pyopenjtalk==0.4.1",
+]
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.10"]
+dev = ["pytest>=7.4", "tokenizers>=0.20"]  # tokenizers: only for the parity tests
+
+[project.scripts]
+libra-tts-addon = "libra_addon.__main__:main"
+
+[tool.setuptools]
+packages = ["libra_addon", "libra_addon.upstream"]
+
+[tool.setuptools.package-data]
+libra_addon = ["pins.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["model: needs the model (downloads about 1.8 GB on the first run)"]

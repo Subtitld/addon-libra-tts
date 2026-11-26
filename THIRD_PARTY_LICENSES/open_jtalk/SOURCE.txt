@@ -1,0 +1,16 @@
+pyopenjtalk 0.4.1 (MIT, its own licence is in THIRD_PARTY_LICENSES/pyopenjtalk/)
+compiles into its native modules:
+
+- Open JTalk 1.11 (Modified BSD): open_jtalk-COPYING
+- HTS Engine API 1.10 (Modified BSD): hts_engine_API-COPYING
+- MeCab, as Open JTalk carries it (used here under its BSD licence, one of
+  the three it is offered under): mecab-COPYING
+
+Source: https://files.pythonhosted.org/packages/source/p/pyopenjtalk/pyopenjtalk-0.4.1.tar.gz
+(lib/open_jtalk, lib/hts_engine_API).
+
+The Japanese dictionary is not in this archive. It downloads on the first
+Japanese line, from
+https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz
+(NAIST Japanese Dictionary, Modified BSD: mecab-naist-jdic-COPYING, and
+the COPYING inside that archive).
