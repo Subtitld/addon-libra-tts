@@ -309,7 +309,7 @@ jobs:
             Text-to-speech for Subtitld with Libra TTS at 24 kHz: 8 voices, each speaking all 16
             of its languages (Arabic, Bengali, Chinese, English, French, German, Hindi, Indonesian,
             Italian, Japanese, Korean, Portuguese, Punjabi, Russian, Spanish, Urdu), in one of 12
-            styles if picked in Configure, with inline sounds like <laugh> and <sigh>.
+            styles if picked in Configure, with inline sounds like `<laugh>` and `<sigh>`.
 
             The archive holds the add-on, ONNX Runtime and pyopenjtalk. The model (1.75 GB, the
             official ONNX release of Ekam/Libra-TTS) downloads on the first line, and the OpenJTalk
