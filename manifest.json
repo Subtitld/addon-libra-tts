@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "id": "libra-tts",
-  "version": "26.11.1",
+  "version": "26.11.2",
   "display_name": "Libra TTS (offline, 16 languages)",
   "summary": "Libra TTS: 8 voices that each speak 16 languages at 24 kHz, in an optional style (whispering, cheerful, documentary...), and inline sounds like <laugh> or <sigh> in the line. The model (1,754 MB) downloads on the first line; Japanese also fetches a 24 MB dictionary. Runs on the CPU at about half real time.",
   "author": "Subtitld",
