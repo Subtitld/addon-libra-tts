@@ -9,3 +9,4 @@ dist-*/
 libra-tts-*.zip*
 libra-tts-*.tar.gz*
 release-staging/
+release-staging-haiku/
