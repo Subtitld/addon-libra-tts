@@ -1,0 +1,5 @@
+# Pure-Python packages the Haiku zip carries in bin/lib (tools/build_haiku.py),
+# at the versions constraints.txt pins: pyopenjtalk's downloader imports tqdm.
+# numpy, ONNX Runtime and pyopenjtalk come from the Haiku packages manifest.json
+# lists instead.
+tqdm==4.70.1
